@@ -1,0 +1,52 @@
+﻿<Window x:Class="LaAntanonaAdmin.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+        mc:Ignorable="d"
+        Title="Admin - La Antañona" Height="600" Width="900"
+        WindowStartupLocation="CenterScreen"
+        TextElement.Foreground="{DynamicResource MaterialDesignBody}"
+        TextElement.FontWeight="Regular"
+        TextElement.FontSize="13"
+        TextOptions.TextFormattingMode="Ideal"
+        TextOptions.TextRenderingMode="Auto"
+        Background="{DynamicResource MaterialDesignPaper}"
+        FontFamily="{DynamicResource MaterialDesignFont}">
+
+    <Grid>
+        <!-- Un contenedor simple para centrar el contenido -->
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+            <materialDesign:Card Padding="32" Margin="16" UniformCornerRadius="15"
+                                 materialDesign:ElevationAssist.Elevation="Dp8">
+
+                <StackPanel Width="300">
+                    <materialDesign:PackIcon Kind="Store" Width="50" Height="50" 
+                             HorizontalAlignment="Center" 
+                             Foreground="{DynamicResource PrimaryHueMidBrush}" />
+
+                    <TextBlock Text="La Antañona" 
+               Style="{StaticResource MaterialDesignHeadline4TextBlock}" 
+               HorizontalAlignment="Center" Margin="0,10,0,0" />
+
+                    <TextBox x:Name="txtUsuario"
+             materialDesign:HintAssist.Hint="Usuario"
+             Style="{StaticResource MaterialDesignFloatingHintTextBox}"
+             Margin="0,20,0,0" />
+
+                    <PasswordBox x:Name="txtPassword"
+                 materialDesign:HintAssist.Hint="Contraseña"
+                 Style="{StaticResource MaterialDesignFloatingHintPasswordBox}"
+                 Margin="0,20,0,0" />
+
+                    <Button x:Name="btnLogin"
+            Margin="0,30,0,0" 
+            Content="INICIAR SESIÓN" 
+            Click="BtnLogin_Click"
+            Style="{StaticResource MaterialDesignRaisedButton}" />
+                </StackPanel>
+            </materialDesign:Card>
+        </StackPanel>
+    </Grid>
+</Window>
